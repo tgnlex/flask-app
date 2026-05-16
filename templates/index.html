@@ -5,12 +5,11 @@
       <main id="home" class="main">
         <h1>Welcome</h1>
         <menu id="main-menu">
-          <li class="menu-item">
-            <a class="link" href="/login">Login</a>
-          </li>
-          <li class="menu-item">
-            <a class="link" href="/about">About</a>
-          </li>
+          {% for item in navigation %}
+            <li class="menu-item">
+              <a href="{{item.href}}">{{item.name}}</a>
+            </li>
+          {% endfor %}
         </menu>
       </main>
     </div>

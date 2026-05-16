@@ -1,15 +1,18 @@
-from flask import Flask 
-
+from flask import Flask, render_template
+from data import navigation 
 app = Flask(__name__)
 
 @app.route('/')
 def index():
-    return 'Index'
+    return render_template('index.html', navigation=navigation )
 
 @app.route('/login')
 def login():
-    return 'Login'
+    return render_template('login.html')
 
+@app.route('/about')
+def about():
+    return render_template('about.html')
 
 @app.route('/user/<username>')
 def profile(username):
