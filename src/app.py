@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask,                                        render_template
 from data import navigation 
 
 app = Flask(__name__)
@@ -17,6 +17,8 @@ def about():
 
 @app.route('/user/<username>')
 def profile(username):
-    return f'{username}\s profile'
+    return f'{username}\'s profile'
 
 
+if __name__ == '__main__:'
+    app.run()
